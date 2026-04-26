@@ -1,0 +1,15 @@
+# 开发笔记
+TODO.md
+
+# WBS 草稿（PDF 为正式版）
+COMP1044_WBS.md
+COMP1044_WBS.docx
+
+# PHP session / 临时文件
+*.tmp
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.DS_Store
